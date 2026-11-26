@@ -1,0 +1,5 @@
+fastapi
+fastmcp
+httpx
+langchain[mcp]>=1.4.0
+uvicorn
