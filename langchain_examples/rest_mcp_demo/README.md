@@ -2,6 +2,8 @@
 
 Both paths look up sample order `123` using the same REST API. The MCP path discovers `get_order_status` on the MCP server before invoking it. Neither path needs a model or API key.
 
+`rest_endpoint.py` defines the FastAPI route. `rest_invocation.py` calls that route over HTTP, and `orders_demo.py` starts either server.
+
 Install the dependencies from this directory:
 
 ```powershell
